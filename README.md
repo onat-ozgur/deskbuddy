@@ -190,7 +190,7 @@ DeskBuddy/
 
 ---
 
-## 🎬 Full Demo Video (YouTube)
+## 🎬 Full Demo Video
 
 <!-- Remove comment markers after replacing VIDEO_ID with your YouTube video ID -->
 <!-- [![DeskBuddy Full Demo Video](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID) -->
