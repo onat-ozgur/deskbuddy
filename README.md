@@ -3,12 +3,14 @@
 # 🤖 DeskBuddy
 
 **A compact, single-button ESP32-C3 desk companion packed with personality, 10 arcade mini-games, a Zen Koi pond, and iOS/Android BLE features.**
+<br>
+
 <!-- 10-second preview GIF (or delete this img tag and drag a short .mp4 here) -->
 <img src="docs/demo.gif" width="520" alt="DeskBuddy 10-second preview">
 
 </div>
 
-> I built DeskBuddy to see how much charm and daily utility I could fit behind a single tactile button on a **0.96" SSD1306 OLED** and a **350 mAh LiPo**. 
+> I built DeskBuddy to see how much charm and daily utility I could fit behind a single tactile button on a **0.96" SSD1306 OLED** and a **350 mAh LiPo**.  
 
 ---
 
