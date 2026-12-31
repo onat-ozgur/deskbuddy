@@ -72,15 +72,21 @@ TP4056 OUT- ───────────────────> ESP32-C3 
 
 ## TP4056 Charge Current Mod
 
-Off-the-shelf TP4056 boards come with a **`1.2 kΩ`** resistor on `R_PROG`, setting the constant-current charge rate to **1000 mA**—roughly **2.86C** for a `350 mAh` cell, which is far too aggressive.
-
-I swapped the stock `1.2 kΩ` resistor for a **`10 kΩ`** through-hole resistor and secured it with hot glue for strain relief and insulation:
-
-![Modified TP4056 board with a 10 kΩ through-hole resistor secured in hot glue](docs/tp4056-10k-mod.jpg)
-
-```text
-I_BAT (mA) ≈ 1200 / R_PROG (kΩ)
-```
+<table>
+  <tr>
+    <td valign="top">
+      <p>Off-the-shelf TP4056 boards come with a <strong><code>1.2 kΩ</code></strong> resistor on <code>R_PROG</code>, setting the constant-current charge rate to <strong>1000 mA</strong>—roughly <strong>2.86C</strong> for a <code>350 mAh</code> cell, which is far too aggressive.</p>
+      <p>I swapped the stock <code>1.2 kΩ</code> resistor for a <strong><code>10 kΩ</code></strong> through-hole resistor and secured it with hot glue for strain relief and insulation:</p>
+      <pre><code>I_BAT (mA) ≈ 1200 / R_PROG (kΩ)</code></pre>
+      <p>With <code>10 kΩ</code>, <code>I_BAT = 1200 / 10 = 120 mA</code>, which keeps charging cooler and gentler—around 3.5–4 hours from empty including the CV taper phase.</p>
+    </td>
+    <td width="250" align="center" valign="middle">
+      <img src="docs/tp4056-10k-mod.jpg" width="220" alt="Modified TP4056 board with a 10 kΩ through-hole resistor secured in hot glue">
+      <br>
+      <sub>10 kΩ through-hole R_PROG mod</sub>
+    </td>
+  </tr>
+</table>
 
 | `R_PROG` | Approx. Charge Current | Rate for 350 mAh LiPo | Status |
 | --- | --- | --- | --- |
@@ -89,9 +95,6 @@ I_BAT (mA) ≈ 1200 / R_PROG (kΩ)
 | `4.0 kΩ` | ~300 mA | ~0.86C | Safe |
 | `4.7 kΩ` | ~255 mA | ~0.73C | Safe |
 | **`10 kΩ`** | **~120 mA** | **~0.34C** | **Installed** |
-
-With `10 kΩ`, `I_BAT = 1200 / 10 = 120 mA`, which keeps charging cooler and gentler—around 3.5–4 hours from empty including the CV taper phase.
-
 ## Single-Button Controls
 
 Since everything lives on one tactile button wired to `GPIO 6`, I split interactions by press gesture:
